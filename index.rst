@@ -66,7 +66,7 @@ For simulated Galactic and extragalactic data products, see the `documentation f
     :maxdepth: 2
     :glob:
 
-    data-products-dp0-3/index
+    Data products <data-products-dp0-3/index>
 
 
 .. _Rubin-Observatory-Documentation-DP0-3-Tutorials:
@@ -81,7 +81,7 @@ help scientists and students learn to use the DP0.3 data products and the Rubin 
     :maxdepth: 2
     :glob:
 
-    tutorials-dp0-3/index
+    Tutorials <tutorials-dp0-3/index>
 
 
 
@@ -97,4 +97,4 @@ Information on this documentation project and how to contribute to it.
     :glob:
     :titlesonly:
 
-    project/index
+    Contributing <project/index>
