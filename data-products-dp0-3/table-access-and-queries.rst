@@ -40,7 +40,7 @@ TAP and ADQL can be used in both the Notebook and Portal aspects.
 
 .. Important::
     If a query takes longer than you expect, please raise the issue as a new topic in the
-    "Support - Data Preview 0" category of the `Rubin Community Forum <https://community.lsst.org/>`_.
+    "Support - Data Products" category of the `Rubin Community Forum <https://community.lsst.org/>`_.
     Rubin staff are happy to investigate and to help tweak queries for optimal execution.
 
 

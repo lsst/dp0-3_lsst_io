@@ -15,5 +15,11 @@ ignore = [
     "https://www.minorplanetcenter.net/iau/MPCORB.html",
     "https://minorplanetcenter.net",
     "https://docushare.lsstcorp.org/docushare/dsweb/Get/LSE-163/LSE-163_DataProductsDefinitionDocumentDPDD.pdf",
-    "http://ls.st/doc-29545"
+    "http://ls.st/doc-29545",
+    # SourceForge answers 403 to automated clients.
+    "https://docutils.sourceforge.io/",
+    # IOP Publishing answers 403 to automated clients.
+    "https://iopscience.iop.org/article/10.1086/659833/pdf",
+    # ADS redirects to scixplorer.org, which answers 405 to automated clients.
+    "https://ui.adsabs.harvard.edu/abs/",
 ]
